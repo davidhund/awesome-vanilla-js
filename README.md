@@ -35,6 +35,7 @@ aka Collapsible
 - [SwiperJS](https://swiperjs.com/) - "The most modern mobile touch slider"
 - [Flickity](https://flickity.metafizzy.co/) - "Touch, responsive, flickable carousels"
 - [Vanilla JS Carousel](https://github.com/zoltantothcom/vanilla-js-carousel) - "Tiny JavaScript carousel with all the features most of us will ever need."
+- [kaiten-scroller](https://github.com/tompenguin/kaiten-scroller) - "A small, zero-dependency library for looping horizontal scroll, built on native scroll and scroll-snap."
 
 ### Drag and drop
 - [SortableJS](https://sortablejs.github.io/sortablejs/) - JavaScript library for reorderable drag-and-drop lists
